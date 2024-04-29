@@ -20,7 +20,7 @@ The Raspberry Pi 3B has the latest (as of writing this article) Raspberry OS (64
 The Software required for my basic setup is limited to [ebusd](https://github.com/john30/ebusd) and I highly recommend to closely follow the documentation provided by John, especially for the correct configuration of the serial interface of the Raspberry Pi. The [Wiki](https://github.com/john30/ebusd/wiki) provided by John is excellent.
 
 **Note:**
-While I have the ebus Adapter Version 3.1 installed in my setup, the latest Version is Version 5 but that does not make much of a difference, except for the combination of which Adapter and which Raspberry Pi model you are connecting - **please check specific instructions in John's Wiki**.
+While I have the ebus Adapter [Adapter Version 3.1](https://adapter.ebusd.eu/v31) installed in my setup, the latest Version is [Adapter Shield](https://adapter.ebusd.eu/v5/)v5 but that does not make much of a difference, except for the combination of which Adapter and which Raspberry Pi model you are connecting - **please check specific instructions in John's [Wiki](https://github.com/john30/ebusd/wiki)**.
 
 Once you have installed ebusd and checked that the adapter works as it should, the real work starts here. The magic comes with the correct configuration files reuquired to decode the messages on the eBUS and make them "human readable".
 For each vendor of an eBUS connected device, specific eBUS massages are defined and used - so there is no "one config fits it all"!
