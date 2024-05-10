@@ -22,9 +22,9 @@ The Software required for my basic setup is limited to [ebusd](https://github.co
 **Note:**
 While I have the ebus Adapter [Adapter Version 3.1](https://adapter.ebusd.eu/v31) installed in my setup, the latest Version is [Adapter Shield](https://adapter.ebusd.eu/v5/)v5 but that does not make much of a difference, except for the combination of which Adapter and which Raspberry Pi model you are connecting - **please check specific instructions in John's [Wiki](https://github.com/john30/ebusd/wiki)**.
 
-Once you have installed ebusd and checked that the adapter works as it should, the real work starts here. The magic comes with the correct configuration files reuquired to decode the messages on the eBUS and make them "human readable".
-For each vendor of an eBUS connected device, specific eBUS massages are defined and used - so there is no "one config fits it all"!
-For several Ochsner Heatpumps the controllers used are 3rd Party devices from "TEM" which are well documented, however, the specific eBUS addresses where relevant data can be found might differ from model to model. But the approach for decoding is always the same and John provides very good tools for decoding and understanding the data.
+Once you have installed ebusd and checked that the adapter works as it should, the real work starts here. The magic comes with the correct configuration files required to decode the messages on the eBUS and make them "human readable".
+For each vendor of an eBUS connected device, specific eBUS messages are defined and used - so there is no "one config fits it all"!
+For Ochsner Heatpumps, the controllers used are 3rd Party devices from "TEM" which are well documented, however, the specific eBUS addresses where relevant data can be found might differ from model to model. But the approach for decoding is always the same and John provides very good tools for decoding and understanding the data.
 
 In case you have the same Ochsner model in use - you can just use my configuration files and you are ready to go and fetch some data.
 
