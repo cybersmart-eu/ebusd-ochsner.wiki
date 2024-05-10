@@ -42,7 +42,8 @@ You could then just access the graphical (Grafana) interface and see all relevan
 
 
 ## Controller is running and data comes in
-So back to the roots. What's next once ebusd is up and running with a valid configuration file (check incoming data with `ebusctl listen` command and you will see the data dropping in. More details on the usage of ebusd in general, specific commands I consider important and my configuration files are provided in my [Repo](https://github.com/cybersmart-eu/ebusd-ochsner).
+So back to the roots. What's next once ebusd is up and running with a valid configuration file (check incoming data with `ebusctl listen` command and you will see the data dropping in. 
+**More details on the usage of ebusd in general, specific commands I consider important and my configuration files are provided in my [Repo](https://github.com/cybersmart-eu/ebusd-ochsner)**.
 
 You just need to know what you want to do with the data. The standard configuration has an MQTT client embedded so once an MQTT broker has been installed (on the RaspPin on your network or even in the Cloud) and configured in ebusd, all data can be fetched with a subscribed MQTT Client (and you can also publish data to be written on the eBUS). This allows integration with many Home Automation Solutions via MQTT (like Home Assistant, Timberwolf Server, ioBroker, Node-RED and hundreds of other solutions).
 
