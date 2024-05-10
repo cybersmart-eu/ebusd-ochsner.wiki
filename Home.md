@@ -38,11 +38,11 @@ Definitely "yes" as the load is very low and the CPU temperature does not requir
 
 Generally speaking, a Rasperry Pi 3B with an eBUS adapter could be configured as a single data collection and visualisation solution for Heatpump monitoring - one box provides it all.
 
-You could then just access the graphical (Grafan) interface and see all relevant data in nice and handy dashboards and in case of questions or issues just show the maintenance guy from the vendor, when he comes for inspection.
+You could then just access the graphical (Grafana) interface and see all relevant data in nice and handy dashboards and in case of questions or issues just show the maintenance guy from the vendor, when he comes for inspection.
 
 
 ## Controller is running and data comes in
-So back to the roots. What's next once ebusd is up and running with a valid configuration file (check incoming data with `ebusctl listen` command and you will see the data dropping in.
+So back to the roots. What's next once ebusd is up and running with a valid configuration file (check incoming data with `ebusctl listen` command and you will see the data dropping in. More details on the usage of ebusd in general, specific commands I consider important and my configuration files are provided in my [Repo](https://github.com/cybersmart-eu/ebusd-ochsner).
 
 You just need to know what you want to do with the data. The standard configuration has an MQTT client embedded so once an MQTT broker has been installed (on the RaspPin on your network or even in the Cloud) and configured in ebusd, all data can be fetched with a subscribed MQTT Client (and you can also publish data to be written on the eBUS). This allows integration with many Home Automation Solutions via MQTT (like Home Assistant, Timberwolf Server, ioBroker, Node-RED and hundreds of other solutions).
 
